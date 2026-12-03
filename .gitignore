@@ -1,0 +1,12 @@
+# Secrets - NEVER commit these
+.env
+
+# Python virtual environment (each computer makes its own)
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Mac junk
+.DS_Store
