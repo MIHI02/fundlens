@@ -9,7 +9,7 @@ from dotenv import load_dotenv
 
 load_dotenv()  # reads ANTHROPIC_API_KEY from the .env file
 
-MODEL = "claude-opus-5-5"
+MODEL = "claude-haiku-5-5"
 
 # The system prompt sets Claude's role for the whole conversation.
 # The user never sees it, but it shapes every answer.
@@ -71,3 +71,4 @@ while True:
 
     # Each reply costs tokens: show how many so you get a feel for cost.
     print(f"[tokens: {reply.usage.input_tokens} in, {reply.usage.output_tokens} out]\n")
+exit
