@@ -10,3 +10,6 @@ __pycache__/
 
 # Mac junk
 .DS_Store
+
+# Downloaded documents (large, and you can re-download them)
+data/*.pdf
