@@ -5,7 +5,7 @@ extract key numbers into a database, and get plain-English summaries.
 
 ## Status
 - [x] Stage 0: Project setup
-- [ ] Stage 1: Chat with Claude via the API
+- [x] Stage 1: Chat with Claude via the API (`python chat.py`)
 - [ ] Stage 2: RAG pipeline over documents
 - [ ] Stage 3: Extract numbers into SQL
 - [ ] Stage 4: Agent with tools
